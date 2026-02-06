@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.ActionBarToolbarApp" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#2C3E50</item>
+        <item name="colorPrimaryDark">#1A252F</item>
+    </style>
+
+    <style name="Theme.ActionBarToolbarApp.NoActionBar" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#2C3E50</item>
+        <item name="colorPrimaryDark">#1A252F</item>
+    </style>
+</resources>

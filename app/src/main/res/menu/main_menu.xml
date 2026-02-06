@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_toolbar_activity"
+        android:title="Toolbar Activity"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_custom_toolbar_activity"
+        android:title="Custom Toolbar Activity"
+        app:showAsAction="never" />
+</menu>
